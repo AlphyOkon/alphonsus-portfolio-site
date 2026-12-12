@@ -11,7 +11,7 @@ const projects = [
     image: "/images/projects/weblyst-movies.png",
     imageAlt: "Weblyst Movies website preview",
     technologies: ["React", "Vite", "OMDb API"],
-    liveUrl: "https://weblyst-movies-pxkenpmlu-alphonsus1.vercel.app/",
+    liveUrl: "https://weblyst-movies-pearl.vercel.app/",
   },
   {
     id: "project-two",
